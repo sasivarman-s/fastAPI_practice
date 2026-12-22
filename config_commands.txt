@@ -1,0 +1,6 @@
+uv init
+uv venv
+.venv\Scripts\activate
+uv add fastapi[standard]
+uv add uvicorn
+uvicorn app:app --host 127.0.0.1 --port 8000  (check app or main)
