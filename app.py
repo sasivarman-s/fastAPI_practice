@@ -50,4 +50,14 @@ def user_from_db(user_id: int):
         raise HTTPException(status_code=status.HTTP_200_OK, detail="user not exist!")
     else:
         return {"message" : "fetched from db", "user" : FAKEDB[user_id]}
-    
+
+
+# self practice API ro add an user in fake db.
+
+@app.post("/add/{user_name}")
+def add_user(user_name : str):
+    if user_name in FAKEDB.values():
+        return {"message" : "user already exist..."}
+    else:
+        FAKEDB[len(FAKEDB)+1] = user_name
+        return {"message" : "created"  ,"data" : str(user_name)}
