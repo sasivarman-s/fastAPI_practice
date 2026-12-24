@@ -5,7 +5,7 @@ app = FastAPI()
 
 @app.get("/")
 def index():
-    return {"message" : "Hello FastApi!..."}
+    return {"message" : "Hello FastApi!...","app" : "https://sasivarman.vercel.app/"}
 
 @app.get("/user/{user_id}")
 def get_user(user_id : int):
