@@ -61,3 +61,6 @@ def add_user(user_name : str):
     else:
         FAKEDB[len(FAKEDB)+1] = user_name
         return {"message" : "created"  ,"data" : str(user_name)}
+
+
+'''Normalisation and Denormalization'''
